@@ -1,0 +1,105 @@
+cv:
+  name: Moshir Harsh
+  label: Postdoctoral Researcher
+  email: btemoshir@gmail.com
+  location: Boston, MA
+  image: ""
+  summary: Researcher at the interface of artificial intelligence, computational biology and statistical physics.
+
+  social_networks:
+    - network: GitHub
+      username: btemoshir
+    - network: LinkedIn
+      username: moshir-harsh
+
+  sections:
+    Experience:
+      - company: Harvard Medical School, Harvard University
+        position: Specialist Postdoctoral Research Fellow
+        location: Boston, MA, USA
+        start_date: 2025
+        end_date: present
+
+      - company: Max Planck Institute of Molecular Physiology (TU Dortmund) / Institute for Artificial Intelligence in Medicine (University of Duisburg-Essen)
+        position: Postdoctoral Research Associate
+        location: Germany
+        start_date: 2024
+        end_date: 2025
+
+      - company: Institut für Theoretische Physik, Georg-August-Universität Göttingen
+        position: Predoctoral Research Associate
+        location: Göttingen, Germany
+        start_date: 2020
+        end_date: 2024
+        highlights:
+          - IMPRS-PBCS Graduate School
+
+      - company: Laboratoire Matières et Systèmes Complexes, Université Paris Diderot
+        position: Master’s Year 2 Stagiaire (Research Intern)
+        location: Paris, France
+        start_date: 2019
+        end_date: 2019
+
+      - company: Laboratoire de Physique Théorique, École Normale Supérieure (ENS)
+        position: Master’s Year 1 Stagiaire (Research Intern)
+        location: Paris, France
+        start_date: 2018
+        end_date: 2018
+
+      - company: DESY Hamburg
+        position: Summer Research Intern
+        location: Hamburg, Germany
+        start_date: 2017
+        end_date: 2017
+
+      - company: European Molecular Biology Laboratory (EMBL)
+        position: Bachelor’s Thesis (Research Trainee)
+        location: Heidelberg, Germany
+        start_date: 2016
+        end_date: 2016
+
+      - company: Nano-bio-photonics group, Indian Institute of Science
+        position: Research Intern
+        location: Bangalore, India
+        start_date: 2015
+        end_date: 2015
+
+    Education:
+      - institution: Georg-August-Universität Göttingen
+        location: Göttingen, Germany
+        area: Theoretical Physics
+        studyType: PhD
+        start_date: 2020
+        end_date: 2024
+        highlights:
+          - "Grade: Magna cum Laude"
+          - "Thesis: [Dynamics and Machine Learning Inference using Memory in Stochastic Biochemical Reaction Networks](http://dx.doi.org/10.53846/goediss-10564)"
+
+      - institution: École Normale Supérieure, Paris
+        location: Paris, France
+        area: Fundamental Physics
+        studyType: MSc
+        start_date: 2017
+        end_date: 2019
+        highlights:
+          - "Grade: Très Bien"
+          - "Thesis: ['Place-cell' emergence and learning of invariant data with restricted Boltzmann machines](https://iopscience.iop.org/article/10.1088/1751-8121/ab7d00)"
+
+      - institution: Indian Institute of Science
+        location: Bangalore, India
+        area: Physics and Biology
+        studyType: BSc (Research)
+        start_date: 2013
+        end_date: 2017
+        highlights:
+          - "Grade: Distinction"
+          - "Thesis: [Theoretical Models for Nuclear Pore Complex Assembly and Validation with Fluorescence Microscopy Experiments](https://www.researchgate.net/publication/377751997)"
+
+    Awards:
+      - title: International Max Planck Research School Excellence Fellowship
+        date: 2021-11-01
+        awarder: IMPRS-PBCS, Göttingen
+
+    Languages:
+      - name: German
+        summary: Goethe-Zertifikat B2 (2024)
