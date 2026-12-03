@@ -20,8 +20,9 @@
   bibtex_show = {true},
   selected    = {true},
   title       = {SpectrSeqTools: LC-MS/MS-Based De Novo Sequencing of Small Ribonucleic Acids with Post-Transcriptional Modifications},
-  author      = {Kühle, Laura C. and Harsh, Moshir and Hermon, Shanice Jessica and Magalang, Juan and Köster, Johannes and Becker, Sidney},
+  author      = {Kühle*, Laura C. and Harsh*, Moshir and Hermon*, Shanice Jessica and Magalang, Juan and Köster, Johannes and Becker, Sidney},
   journal     = {Analytical Chemistry},
+  annotation  = {* Equal contribution (co-first authors)},
   volume      = {98},
   number      = {39},
   pages       = {28784--28797},
@@ -30,6 +31,7 @@
   publisher   = {American Chemical Society},
   doi         = {10.1021/acs.analchem.6c02546},
   html        = {https://doi.org/10.1021/acs.analchem.6c02546},
+  code        = {https://github.com/spectrseq/spectrseqtools},
   abstract    = {Post-transcriptional RNA modifications are key regulators of fundamental cellular processes. Yet, their precise biological functions remain largely unresolved. A major challenge is their reliable detection. While sequencing-based approaches are limited to a small subset of RNA modifications, mass spectrometry has the potential to directly identify various modified nucleotides within their sequence context. However, existing tools for nucleic acid analysis offer severely constrained functionality. Here, we introduce a set of algorithmic innovations implemented in SpectrSeqTools, an open-source LC-MS/MS-based software platform that enables fully automated de novo RNA sequencing together with comprehensive modification profiling of short RNA fragments directly from raw data. We further validated prediction accuracy and robustness using experimental and simulated data. As such, SpectrSeqTools effectively broadens the scope of nucleic acid mass spectrometry, enabling the read-out of up to 144 RNA modifications within their sequence context.}
 }
 
@@ -38,10 +40,11 @@
   bibtex_show = {true},
   selected    = {true},
   title       = {Identifying cohorts at elevated risk of cancers using generative modeling of patient health states},
-  author      = {Khan, Asif and Forster, Duncan T. and Harsh, Moshir and Zheng, Chunlei and Warner, Erica T. and Ritter, Daniel and Chang, Allison and Wei, Qi and Sorensen, Tanya K. and Marks, Debora S. and Sequist, Lecia V. and Hadlock, Jennifer and Fillmore, Nathanael R. and Sander, Chris},
+  author      = {Khan, Asif and Forster†, Duncan T. and Harsh†, Moshir and Zheng†, Chunlei and Warner, Erica T. and Ritter, Daniel and Chang, Allison and Wei, Qi and Sorensen, Tanya K. and Marks, Debora S. and Sequist, Lecia V. and Hadlock, Jennifer and Fillmore, Nathanael R. and Sander, Chris},
   year        = {2026},
   month       = {sep},
   howpublished = {medRxiv preprint},
+  annotation  = {† Equal contribution (co-second authors)},
   doi         = {10.64898/2026.09.09.26362676},
   html        = {https://doi.org/10.64898/2026.09.09.26362676},
   abstract    = {While large language models are powerful generators of new text, forecasting disease progression from longitudinal health histories remains a challenging problem. We introduce GenEHR, an autoregressive generative model trained on electronic health records (EHRs) from millions of patients in diverse health systems. The model learns from real-world multimodal patient histories, including diagnoses, medications, lab values, and procedures while explicitly representing irregular intervals between visits to forecast future clinical events. We combine the general-purpose patient representation learned during foundational training with parameter-efficient supervised adaptation for the task of risk stratification for 17 cancer types. In five large EHR cohorts, supervised adaptation substantially improved prediction performance of a first cancer diagnosis within a five year horizon window. Our retrospective results support the prospective evaluation of GenEHR-CancerRisk as a clinical decision-support tool for prioritizing high-risk patients for screening and prevention of aggressive cancer types, such as pancreatic and ovarian cancer.}

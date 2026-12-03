@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: Researcher | Artificial Intelligence | Computational Biology | Statistical Physics
 
@@ -9,22 +9,34 @@ profile:
   image: prof_pic.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Harvard Medical School</p>
-    <p>210 Longwood Avenue</p>
-    <p>Armenise Building, 6th Floor</p>
-    <p>Boston, MA 02115, USA</p>
+    <p><strong>Harvard Medical School</strong><br>210 Longwood Avenue<br>Armenise Building, 6th Floor<br>Boston, MA 02115, USA</p>
+    <p><strong>Max Planck Institute of Molecular Physiology</strong><br>Otto-Hahn-Str. 11<br>44227 Dortmund, Germany</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # news is rendered below with the timeline include instead
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
 ---
+
+<style>
+  /* Homepage-only tweaks; kept here so the theme's own files stay untouched. */
+  .post-header .desc { font-weight: 700; margin-bottom: 2.5rem; }
+  .post h2 { text-transform: capitalize; margin-top: 3.5rem; clear: both; scroll-margin-top: 5rem; }
+  /* Venue labels (arXiv, MLST, ...) as plain outlined boxes instead of coloured badges. */
+  .publications ol.bibliography li .abbr abbr { background-color: transparent !important; color: var(--global-text-color) !important; border: 1px solid var(--global-text-color); }
+  .publications ol.bibliography li .abbr abbr a { color: var(--global-text-color) !important; }
+  .profile .more-info p { display: block; margin-bottom: 0.75rem; }
+  /* The bio becomes its own column beside the photo, so its text never wraps underneath it. */
+  @media (min-width: 576px) { .bio { overflow: hidden; } }
+</style>
+
+<div class="bio" markdown="1">
 
 I’m a postdoctoral researcher at [Harvard Medical School](https://hms.harvard.edu/), working in the [Sander Lab](https://www.sanderlab.org/#/) (along with the [Marks Lab](https://marks.hms.harvard.edu/)) on developing AI methods for early clinical disease risk assessment and for developing data-driven understanding of cellular processes, especially pertaining to cancer using perturbation biology methods. My work combines ideas from statistical physics and machine learning to better understand how complex structure and function emerge from noisy high-dimensional biological data – bridging scales from single cells to healthcare outcomes!
 
@@ -34,7 +46,9 @@ I completed my PhD in Statistical Physics and Machine Learning at the [Institute
 
 Feel free to explore my [publications](/publications/) or [reach out](mailto:btemoshir@gmail.com) to forge new collaborations – I’d be happy to connect. I’m especially drawn to problems where theory and data-driven applications meet, and where methods developed in physics and AI can help us ask and answer better questions about biology.
 
-<h2>Research Experience</h2>
+</div>
+
+<h2 id="experience">Research Experience</h2>
 
 <div class="table-responsive">
 <table class="table table-sm table-borderless">
@@ -49,7 +63,7 @@ Feel free to explore my [publications](/publications/) or [reach out](mailto:bte
 </table>
 </div>
 
-<h2>Education</h2>
+<h2 id="education">Education</h2>
 
 <div class="table-responsive">
 <table class="table table-sm table-borderless">
@@ -58,3 +72,9 @@ Feel free to explore my [publications](/publications/) or [reach out](mailto:bte
   <tr><th scope="row">2013 – 2017</th><td><strong>BSc (Research) in Physics and Biology</strong><br>Indian Institute of Science, Bangalore · Grade: Distinction<br>Thesis: <a href="https://www.researchgate.net/publication/377751997">Theoretical Models for Nuclear Pore Complex Assembly and Validation with Fluorescence Microscopy Experiments</a></td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/iisc.png" alt="IISc logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
 </table>
 </div>
+
+<h2 id="news">News</h2>
+
+{% include news_timeline.liquid limit=5 %}
+
+<a class="news-all" href="/news/">All news →</a>
