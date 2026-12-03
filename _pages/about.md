@@ -31,7 +31,9 @@ latest_posts:
   /* Venue labels (arXiv, MLST, ...) as plain outlined boxes instead of coloured badges. */
   .publications ol.bibliography li .abbr abbr { background-color: transparent !important; color: var(--global-text-color) !important; border: 1px solid var(--global-text-color); }
   .publications ol.bibliography li .abbr abbr a { color: var(--global-text-color) !important; }
-  .profile .more-info p { display: block; margin-bottom: 0.75rem; }
+  /* Addresses under the photo: smaller text, a clear gap below the photo and between the two addresses. */
+  .profile .more-info { margin-top: 1.25rem; font-size: 0.8rem; line-height: 1.45; }
+  .profile .more-info p { display: block; margin-bottom: 1.25rem; }
   /* The bio becomes its own column beside the photo, so its text never wraps underneath it. */
   @media (min-width: 576px) { .bio { overflow: hidden; } }
 </style>
