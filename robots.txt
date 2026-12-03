@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://btemoshir.github.io/sitemap.xml
