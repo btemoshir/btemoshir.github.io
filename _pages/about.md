@@ -12,7 +12,7 @@ profile:
     <p><strong>Harvard Medical School</strong><br>210 Longwood Avenue<br>Armenise Building, 6th Floor<br>Boston, MA 02115, USA</p>
     <p><strong>Max Planck Institute of Molecular Physiology</strong><br>Otto-Hahn-Str. 11<br>44227 Dortmund, Germany</p>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
+selected_papers: false # selected papers are rendered below, followed by an "All publications" link
 social: false # includes social icons at the bottom of the page
 
 announcements:
@@ -34,6 +34,18 @@ latest_posts:
   /* Addresses under the photo: smaller text, a clear gap below the photo and between the two addresses. */
   .profile .more-info { margin-top: 1.25rem; font-size: 0.8rem; line-height: 1.45; }
   .profile .more-info p { display: block; margin-bottom: 1.25rem; }
+  /* Institution logos in the experience/education tables; smaller and in a narrower column on phones. */
+  .logo-cell { width: 22%; text-align: right; vertical-align: middle; }
+  .inst-logo { max-height: 50px; max-width: 140px; margin-left: 6px; }
+  .inst-logo-pair { max-width: 70px; }
+  /* "All news →" / "All publications →" links under their sections. */
+  .see-all { display: inline-block; margin-top: 0.25rem; font-weight: 600; color: var(--global-text-color); text-decoration: underline; text-underline-offset: 2px; }
+  .see-all:hover { color: var(--global-text-color-light); }
+  @media (max-width: 575.98px) {
+    .logo-cell { width: auto; padding-left: 0.25rem !important; white-space: nowrap; }
+    .inst-logo { max-height: 32px; max-width: 64px; margin-left: 3px; }
+    .inst-logo-pair { max-width: 34px; }
+  }
   /* The bio becomes its own column beside the photo, so its text never wraps underneath it. */
   @media (min-width: 576px) { .bio { overflow: hidden; } }
 </style>
@@ -54,14 +66,14 @@ Feel free to explore my [publications](/publications/) or [reach out](mailto:bte
 
 <div class="table-responsive">
 <table class="table table-sm table-borderless">
-  <tr><th scope="row" style="width: 20%">2025 – present</th><td><strong>Specialist Postdoctoral Research Fellow</strong><br>Harvard Medical School, Harvard University</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/harvardmed.png" alt="Harvard Medical School logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2024 – 2025</th><td><strong>Postdoctoral Research Associate</strong><br>Technical University Dortmund (MPI Dortmund) / University of Duisburg-Essen (IKIM)</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/mpi.jpg" alt="MPI Dortmund logo" style="max-height: 50px; max-width: 70px; margin-left: 6px"><img src="/assets/img/logos/iikim.png" alt="IKIM Essen logo" style="max-height: 50px; max-width: 70px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2020 – 2024</th><td><strong>Predoctoral Research Associate</strong><br>Institut für Theoretische Physik, Georg-August-Universität Göttingen<br>IMPRS-PBCS Graduate School · Grade: Magna cum Laude</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/itp.jpg" alt="ITP Göttingen logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2019</th><td><strong>Master’s Year 2 Stagiaire (Research Intern)</strong><br>Laboratoire Matières et Systèmes Complexes, Université Paris Diderot, Paris</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/diderot.jpg" alt="Université Paris Diderot logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2018</th><td><strong>Master’s Year 1 Stagiaire (Research Intern)</strong><br>Laboratoire de Physique Théorique, École Normale Supérieure (ENS), Paris</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/lpens.png" alt="LPENS logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2017</th><td><strong>Summer Research Intern</strong><br>DESY Hamburg</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/desy.png" alt="DESY logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2016</th><td><strong>Bachelor’s Thesis (Research Trainee)</strong><br>European Molecular Biology Laboratory (EMBL), Heidelberg</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/embl.png" alt="EMBL logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2015</th><td><strong>Research Intern</strong><br>Nano-bio-photonics group, Indian Institute of Science, Bangalore</td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/iisc.png" alt="IISc logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
+  <tr><th scope="row" style="width: 20%">2025 – present</th><td><strong>Specialist Postdoctoral Research Fellow</strong><br>Harvard Medical School, Harvard University</td><td class="logo-cell"><img src="/assets/img/logos/harvardmed.png" alt="Harvard Medical School logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2024 – 2025</th><td><strong>Postdoctoral Research Associate</strong><br>Technical University Dortmund (MPI Dortmund) / University of Duisburg-Essen (IKIM)</td><td class="logo-cell"><img src="/assets/img/logos/mpi.jpg" alt="MPI Dortmund logo" class="inst-logo inst-logo-pair"><img src="/assets/img/logos/iikim.png" alt="IKIM Essen logo" class="inst-logo inst-logo-pair"></td></tr>
+  <tr><th scope="row">2020 – 2024</th><td><strong>Predoctoral Research Associate</strong><br>Institut für Theoretische Physik, Georg-August-Universität Göttingen<br>IMPRS-PBCS Graduate School · Grade: Magna cum Laude</td><td class="logo-cell"><img src="/assets/img/logos/itp.jpg" alt="ITP Göttingen logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2019</th><td><strong>Master’s Year 2 Stagiaire (Research Intern)</strong><br>Laboratoire Matières et Systèmes Complexes, Université Paris Diderot, Paris</td><td class="logo-cell"><img src="/assets/img/logos/diderot.jpg" alt="Université Paris Diderot logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2018</th><td><strong>Master’s Year 1 Stagiaire (Research Intern)</strong><br>Laboratoire de Physique Théorique, École Normale Supérieure (ENS), Paris</td><td class="logo-cell"><img src="/assets/img/logos/lpens.png" alt="LPENS logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2017</th><td><strong>Summer Research Intern</strong><br>DESY Hamburg</td><td class="logo-cell"><img src="/assets/img/logos/desy.png" alt="DESY logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2016</th><td><strong>Bachelor’s Thesis (Research Trainee)</strong><br>European Molecular Biology Laboratory (EMBL), Heidelberg</td><td class="logo-cell"><img src="/assets/img/logos/embl.png" alt="EMBL logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2015</th><td><strong>Research Intern</strong><br>Nano-bio-photonics group, Indian Institute of Science, Bangalore</td><td class="logo-cell"><img src="/assets/img/logos/iisc.png" alt="IISc logo" class="inst-logo"></td></tr>
 </table>
 </div>
 
@@ -69,9 +81,9 @@ Feel free to explore my [publications](/publications/) or [reach out](mailto:bte
 
 <div class="table-responsive">
 <table class="table table-sm table-borderless">
-  <tr><th scope="row" style="width: 20%">2020 – 2024</th><td><strong>PhD in Theoretical Physics</strong><br>Georg-August-Universität Göttingen · Grade: Magna cum Laude<br>Thesis: <a href="http://dx.doi.org/10.53846/goediss-10564">Dynamics and Machine Learning Inference using Memory in Stochastic Biochemical Reaction Networks</a></td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/unigoe.jpg" alt="Universität Göttingen logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2017 – 2019</th><td><strong>MSc in Fundamental Physics</strong><br>École Normale Supérieure, Paris · Grade: Très Bien<br>Thesis: <a href="https://iopscience.iop.org/article/10.1088/1751-8121/ab7d00">‘Place-cell’ emergence and learning of invariant data with restricted Boltzmann machines: breaking and dynamical restoration of continuous symmetries in the weight space</a></td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/ens.png" alt="ENS Paris logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
-  <tr><th scope="row">2013 – 2017</th><td><strong>BSc (Research) in Physics and Biology</strong><br>Indian Institute of Science, Bangalore · Grade: Distinction<br>Thesis: <a href="https://www.researchgate.net/publication/377751997">Theoretical Models for Nuclear Pore Complex Assembly and Validation with Fluorescence Microscopy Experiments</a></td><td style="width: 22%; text-align: right; vertical-align: middle"><img src="/assets/img/logos/iisc.png" alt="IISc logo" style="max-height: 50px; max-width: 140px; margin-left: 6px"></td></tr>
+  <tr><th scope="row" style="width: 20%">2020 – 2024</th><td><strong>PhD in Theoretical Physics</strong><br>Georg-August-Universität Göttingen · Grade: Magna cum Laude<br>Thesis: <a href="http://dx.doi.org/10.53846/goediss-10564">Dynamics and Machine Learning Inference using Memory in Stochastic Biochemical Reaction Networks</a></td><td class="logo-cell"><img src="/assets/img/logos/unigoe.jpg" alt="Universität Göttingen logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2017 – 2019</th><td><strong>MSc in Fundamental Physics</strong><br>École Normale Supérieure, Paris · Grade: Très Bien<br>Thesis: <a href="https://iopscience.iop.org/article/10.1088/1751-8121/ab7d00">‘Place-cell’ emergence and learning of invariant data with restricted Boltzmann machines: breaking and dynamical restoration of continuous symmetries in the weight space</a></td><td class="logo-cell"><img src="/assets/img/logos/ens.png" alt="ENS Paris logo" class="inst-logo"></td></tr>
+  <tr><th scope="row">2013 – 2017</th><td><strong>BSc (Research) in Physics and Biology</strong><br>Indian Institute of Science, Bangalore · Grade: Distinction<br>Thesis: <a href="https://www.researchgate.net/publication/377751997">Theoretical Models for Nuclear Pore Complex Assembly and Validation with Fluorescence Microscopy Experiments</a></td><td class="logo-cell"><img src="/assets/img/logos/iisc.png" alt="IISc logo" class="inst-logo"></td></tr>
 </table>
 </div>
 
@@ -79,4 +91,10 @@ Feel free to explore my [publications](/publications/) or [reach out](mailto:bte
 
 {% include news_timeline.liquid limit=5 %}
 
-<a class="news-all" href="/news/">All news →</a>
+<a class="see-all" href="/news/">All news →</a>
+
+<h2 id="selected-publications">Selected Publications</h2>
+
+{% include selected_papers.liquid %}
+
+<a class="see-all" href="/publications/">All publications →</a>
